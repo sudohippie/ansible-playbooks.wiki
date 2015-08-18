@@ -1,4 +1,2 @@
-# Linux Mint
-
-## Maximize Terminal Window
+### Maximize Terminal Window
     gnome-terminal --window --maximize
